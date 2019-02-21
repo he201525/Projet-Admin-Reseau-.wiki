@@ -11,5 +11,5 @@
    - [Configuration Postfix](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Postfix)
    - [Configuration Dovecot](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Dovecot)
    - [Maintenance mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-mail)
-3. [Mission III & IV : VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/VoIP)
+3. [Mission III : VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/VoIP)
    - [Configuration Asterisk](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Asterisk)
