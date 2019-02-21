@@ -1,15 +1,15 @@
-# [Home]
-1. [Mission I : Web & DNS]
-   - [Installation Web]
-   - [Installation DNS]
-   - [Configuration Web]
-   - [Configuration DNS]
-   - [Maintenance Web]
-   - [Maintenance DNS]
-2. [Mission II : Mail]
-   - [Installation mail]
-   - [Configuration Postfix]
-   - [Configuration Dovecot]
-   - [Maintenance mail]
-3. [Mission III & IV : VoIP]
-   - [Configuration Asterisk]
+# [Home](https://github.com/he201525/Projet-Admin-Reseau-/wiki)
+1. [Mission I : Web & DNS](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Web-&-DNS)
+   - [Installation Web](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Install-web)
+   - [Installation DNS](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Install-DNS)
+   - [Configuration Web](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-WEB)
+   - [Configuration DNS](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-DNS)
+   - [Maintenance Web](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-WEB)
+   - [Maintenance DNS](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-DNS)
+2. [Mission II : Mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Mail)
+   - [Installation mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Installation-&-utilisation)
+   - [Configuration Postfix](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Postfix)
+   - [Configuration Dovecot](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Dovecot)
+   - [Maintenance mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-mail)
+3. [Mission III & IV : VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/VoIP)
+   - [Configuration Asterisk](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Asterisk)
