@@ -1,6 +1,6 @@
 # Apache
 
-## installation Apache
+## Installation Apache
 
 Pour notre serveur web, nous avons décidé d'utiliser Apache car c'est un des serveur les plus utilisé.<br>
 Pour installer Apache, nous avons tapé ces commandes:<br>
@@ -17,7 +17,7 @@ Une fois terminé, vous pouvez voir si il y a une erreur de syntaxe en tapant la
 Pour finir, relancez le serveur pour implenter les modifications : <br>
 `$ sudo systemctl restart apache2`<br>
 
-## installation mySql et php
+## Installation mySql et php
 
 Comme pour Apache, pour télécharger mySql et php il vous faudra utilisé la commande :<br> 
 `$ sudo apt-get install mysql-server`<br>
