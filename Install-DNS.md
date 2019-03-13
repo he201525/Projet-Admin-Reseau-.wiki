@@ -2,7 +2,7 @@
 
 ## Installation Bind
 
-Pour le choix de notre DNS nous avons décidé d'utiliser bind car c'est le serveur que nous avons vu au cour.<br>
+Pour le choix de notre DNS nous avons décidé d'utiliser bind, car nous pensons que c'est un des meileurs serveur pour nortre dns.<br>
 Pour installer bind, nous avons taper la commande:<br>
 `$ apt-get install bind9`<br>
 
