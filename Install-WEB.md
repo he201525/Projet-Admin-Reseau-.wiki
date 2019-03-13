@@ -2,7 +2,7 @@
 
 ## Installation Apache
 
-Pour notre serveur web, nous avons décidé d'utiliser Apache car c'est un des serveur les plus utilisé.<br>
+Pour notre serveur web, nous avons décidé d'utiliser Apache car c'est un des serveur les plus utilisé. Et donc plus facile pour trouver de la documentation sur le sujet.<br>
 Pour installer Apache, nous avons tapé ces commandes:<br>
 `$ sudo apt-get update`<br>
 `$ sudo apt-get install apache2`<br>
