@@ -7,15 +7,17 @@ Pour installer bind, nous avons taper la commande:<br>
 `$ apt-get install bind9`<br>
 
 Ensuite, dans le fichier **named.conf.local**, qui se trouve dans **/etc/bind** nous spécifions la zone avec laquelle on travaille : 
-`$TTL 604800     ; 1 semaine<br>
-$ORIGIN wt18.ephec-ti.be.<br>
-@       IN SOA  ns.wt18.ephec-ti.be. admin.wt18.ephec-ti.be. (<br>
-                                2013020905 ;serial<br>
-                                3600       ; refresh (1 hour)<br>
-                                3000       ; retry (50 minutes)<br>
-                                4619200    ; expire (7 weeks 4 days 11 hours 6 minutes 40 seconds)<br>
-                                604800     ; minimum (1 week)<br>
-                                )<br>
-
-@               IN      NS      ns.wt18.ephec-ti.be.`
+`$TTL    604800`
+`@       IN      SOA     ns.wt18.ephec-ti.be. admin.wt18.ephec-ti.be. (`
+                              `2         ; Serial`
+                         `604800         ; Refresh`
+                          `86400         ; Retry`
+                        `2419200         ; Expire`
+                         `604800 )       ; Negative Cache TTL`
+`;`
+`@       IN      NS      ns.wt18.ephec-ti.be.`
+`ns      IN      A       51.77.245.43`
+`www     IN      A       51.77.245.43`
+`b2b     IN      A       51.77.245.43`
+`intranet IN     A       51.77.245.43`
 
