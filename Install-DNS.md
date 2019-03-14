@@ -10,7 +10,13 @@ Ensuite, dans le fichier **named.conf.local**, qui se trouve dans **/etc/bind** 
 [fichier de zone](Projet-Admin-Reseau-/DNS/db.wt18.ephec-ti.be)<br>
 
 N'oubliez pas de redémarrer votre serveur pour enregistrer vos modifications : <br>
-`$ /etc/init.d/bind9 restart`
+`$ /etc/init.d/bind9 restart`<br>
+
+Sur base de l'image Bind - Docker créée par sameersbn, invoquée par la commande : 
+`docker pull sameersbn/bind`
+
+On lance le container bind grâce à :<br>
+`docker run --name bind -d -p 53:53/tcp -p 53:53/udp -v /srv/docker/dns/:/data/ sameersbn/bind`
 
       
 
