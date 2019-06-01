@@ -1,2 +1,2 @@
-### Groupe 18
-## Aymeric Ponjee, Célia Hassaine & Zita Almasy 
+# Groupe 18 - WoodyToys
+### Aymeric Ponjee, Célia Hassaine & Zita Almasy 
