@@ -3,9 +3,10 @@
 ## Cahier des charges
 L’entreprise souhaite adopter une téléphonie basée sur IP. Cela signifie deux choses :<br>
 
-L’entreprise doit être accessible en VoIP depuis Internet, afin que des clients puissent la contacter. Les appels doivent aboutir sur le poste de la secrétaire.<br>
-Les employés disposent de softphones sur leurs ordinateurs, à l’exception des ouvriers qui ont un poste de téléphonie IP à disposition.<br>
-Les employés de l’entreprise doivent pouvoir communiquer entre eux, à l’intérieur de l’entreprise, mais également depuis l’extérieur dans le cas des commerciaux qui sont souvent en déplacement. Les types d’employés sont les suivants :<br>
+* L’entreprise doit être accessible en VoIP depuis Internet, afin que des clients puissent la contacter. Les appels doivent aboutir sur le poste de la secrétaire.<br>
+* Les employés disposent de softphones sur leurs ordinateurs, à l’exception des ouvriers qui ont un poste de téléphonie IP à disposition.<br>
+* Les employés de l’entreprise doivent pouvoir communiquer entre eux, à l’intérieur de l’entreprise, mais également depuis l’extérieur dans le cas des commerciaux qui sont souvent en déplacement. 
+### Les types d’employés sont les suivants :<br>
 — Les ouvriers : Ils disposent d’un poste de téléphonie IP dans leur atelier pour joindre les autres départements internes.<br>
 — La secrétaire : Elle dispose d’un PC sur lequel se trouve un softphone, lui permettant de contacter n’importe qui.<br>
 — Le service comptable : Réparti dans deux bureaux, il dispose d’un numéro unique permettant de joindre le premier comptable disponible, ainsi que d’un numéro spécifique par bureau. Les comptables peuvent joindre l’extérieur et tout le monde en interne à l’exception du directeur.<br>
@@ -24,13 +25,15 @@ A la fin de cette mission de deux semaines, vous devrez :<br>
 (facultatif : exporter automatiquement sur DockerHub les images spécifiques que vous auriez éventuellement développées),<br>
 * avoir documenté la procédure d’installation (et toute autre information jugée intéressante, telle que l’ajout ou * la suppression d’un utilisateur) sur le Wiki de la page Github de votre groupe,
 * fournir un schéma physique (répartition des containers sur les VPS) et un schéma logique (liens entre les services, adressage IP) de votre réseau.
-A la fin du projet, vous devrez :<br>
+
+### A la fin du projet, vous devrez :<br>
 
 1. défendre l’ensemble de votre infrastructure lors de l’examen,<br>
 1. remettre un rapport synthétisant les rapports intermédiaires remis au cours du semestre,<br>
 1. avoir l’ensemble de votre configuration disponible sur votre repository Github/DockerHub,<br>
 1. avoir finalisé votre documentation sur le wiki du repository Github,<br>
 1. avoir complété vos schémas réseaux avec l’ensemble des services déployés.<br>
+
 ## Description du rapport attendu
 Dans les rapports devront figurer les éléments suivants :<br>
 
