@@ -1,7 +1,7 @@
 # Web & DNS
 ## Etape 1: <br>
 
-**Avant de commencer, il est important de mettre en place les outils utile à la réalisation du projet. Il faut (entre autre) :**<br>
+**Avant de commencer, il est important de mettre en place les outils utiles à la réalisation du projet. Il faut (entre autre) :**<br>
 *  Créer un repository Github (héberger les fichier de configuration)<br>
 *  Créer un Wiki et penser à sa structure<br>
 *  Convenir du moyen de communication du groupe<br>
