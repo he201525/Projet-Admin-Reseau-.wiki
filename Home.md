@@ -1,5 +1,5 @@
 # Bienvenue sur le wiki du groupe 18
-#### Nous sommes le groupe 18 pour le projet 
+
 # Projet
 L'entreprise WoodyToys (WT), fabriquant de jouet en bois. Possède une usine qui comporte un atelier (fabrication), un hangar (stockage et transport) ainsi que des bureaux (administration).<br>
 <br>
