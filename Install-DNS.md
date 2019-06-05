@@ -2,21 +2,10 @@
 
 ## Installation Bind
 
-Pour le choix de notre DNS nous avons décidé d'utiliser bind, car nous pensons que c'est un des meileurs serveur pour nortre dns.<br>
-Pour installer bind, nous avons taper la commande:<br>
-`$ apt-get install bind9`<br>
-
-Ensuite, dans le fichier **named.conf.local**, qui se trouve dans **/etc/bind** nous spécifions la zone avec laquelle on travaille, voici le lien de notre fichier de zone :  
-[fichier de zone](Projet-Admin-Reseau-/DNS/db.wt18.ephec-ti.be)<br>
-
-N'oubliez pas de redémarrer votre serveur pour enregistrer vos modifications : <br>
-`$ /etc/init.d/bind9 restart`<br>
-
-Sur base de l'image Bind - Docker créée par sameersbn, invoquée par la commande : 
-`docker pull sameersbn/bind`
-
-On lance le container bind grâce à :<br>
-`docker run --name bind -d -p 53:53/tcp -p 53:53/udp -v /srv/docker/dns/:/data/ sameersbn/bind`
-
-      
-
+Pour notre serveur DNS, nous avons décidé d'utiliser bind car c'est un des serveur les plus utilisé. Et donc plus facile pour trouver de la documentation sur le sujet. De plus, c'est un des services les plus sécurisé au monde.<br>
+Nous avons créé un Dockerfile pour bind.<br>
+Dans le Dockerfile, nous avons procédé de manière suivante :<br>
+1. Version de l'OS.
+1. Installation des outils nécessaire.
+1. Copie des configurations dans les bons root
+1. Port utilisé.
