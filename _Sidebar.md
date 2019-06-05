@@ -14,4 +14,4 @@
 3. [Mission III : VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/VoIP)
    - [Installation VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Install-VoIP)
    - [Configuration VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-VoIP)
-   - [Configuration VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-VoIP)
+   - [Maintenance VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-VoIP)
