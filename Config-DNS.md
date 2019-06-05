@@ -1,8 +1,12 @@
-Pour les configurations web, nous avons réparti nos config en 3 dossiers:<br>
-* **www** pour la page d’accueil
-* **intranet** pour notre page interne
-* **b2b** pour notre page dynamique avec bdd
+# Bind
+
+## Configuration bind
+
+Pour les configurations dns, nous avons un dossier de configuration reprenant dedans plusieurs fichiers : <br>
+* **db.wt18.ephec-ti.be**
+* **named.conf**
+* **named.conf.default-zones**
+* **named.conf.local**
+* **named.conf.options**
 <br>
-Les dossiers sont réparti à chaque fois en deux. Le fichier de <i>config</i> et le dossier contenant <i>la page html</i> de notre site (+éventuel fichier tels que css, php, js,.. pour la mise en forme).
-<br>
-Pour plus de détails, nous vous invitons à aller voir notre code avec toutes nos configurations <a title="web" href="https://github.com/he201525/Projet-Admin-Reseau-/tree/master/WEB">WEB</a>.
+Pour plus de détails, nous vous invitons à aller voir notre code avec toutes nos configurations <a title="dns" href="https://github.com/he201525/Projet-Admin-Reseau-/tree/master/DNS">DNS</a>.
