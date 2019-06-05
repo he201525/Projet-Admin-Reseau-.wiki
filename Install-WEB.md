@@ -1,6 +1,6 @@
-# Apache
+# WEB
 
-## Installation Apache
+## Installation WEB
 
 Pour notre serveur web, nous avons décidé d'utiliser Apache car c'est un des serveur les plus utilisé. Et donc plus facile pour trouver de la documentation sur le sujet.<br>
 Nous avons créé un Dockerfile pour apache.<br>
