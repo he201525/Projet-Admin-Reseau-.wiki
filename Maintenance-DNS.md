@@ -1,5 +1,5 @@
 # BIND
-## Maintenance bind
+## Maintenance DNS
 Pour notre service dns, le domaine a été correctement encodé, et nous n'avons aucun problème.
 <br><br>
 Ce qu'il nous manque pour notre service dns:
