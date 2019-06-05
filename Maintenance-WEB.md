@@ -6,6 +6,6 @@ Ce qu'il nous manque pour notre service web:
 * Un réseau interne pour la page intranet
 * Une base de données pour la page b2b
 <br>
-Possibles améliorations : 
+Possibles améliorations : <br>
 * Améliorer l'aspect de la page intranet 
 * faire en sorte que notre page contact soit un réel formulaire
