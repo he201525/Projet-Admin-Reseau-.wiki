@@ -7,7 +7,7 @@
    - [Maintenance Web](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-WEB)
    - [Maintenance DNS](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-DNS)
 2. [Mission II : Mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Mail)
-   - [Installation mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Installation-&-utilisation)
+   - [Installation mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Install-mail)
    - [Configuration Postfix](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Postfix)
    - [Configuration Dovecot](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Dovecot)
    - [Maintenance mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-mail)
