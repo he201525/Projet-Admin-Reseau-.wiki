@@ -12,4 +12,6 @@
    - [Configuration Dovecot](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Dovecot)
    - [Maintenance mail](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Maintenance-mail)
 3. [Mission III : VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/VoIP)
-   - [Configuration Asterisk](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-Asterisk)
+   - [Installation VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Install-VoIP)
+   - [Configuration VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-VoIP)
+   - [Configuration VoIP](https://github.com/he201525/Projet-Admin-Reseau-/wiki/Config-VoIP)
