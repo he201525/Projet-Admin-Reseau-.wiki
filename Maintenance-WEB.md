@@ -7,5 +7,5 @@ Ce qu'il nous manque pour notre service web:
 * Une base de données pour la page b2b
 <br>
 Possibles améliorations : <br>
-* Améliorer l'aspect de la page intranet 
-* faire en sorte que notre page contact soit un réel formulaire
+* Améliorer l'aspect de la page intranet<br>
+* Faire en sorte que notre page contact soit un réel formulaire
